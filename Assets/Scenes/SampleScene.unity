@@ -235,7 +235,7 @@ GameObject:
   - component: {fileID: 79701672}
   m_Layer: 0
   m_Name: Player1
-  m_TagString: Untagged
+  m_TagString: PaddlePlayer
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -327,7 +327,7 @@ Transform:
   m_GameObject: {fileID: 79701671}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -8.21, y: 2, z: 0}
+  m_LocalPosition: {x: -8.21, y: 0.32, z: 0}
   m_LocalScale: {x: 0.4215625, y: 2.784375, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -621,7 +621,7 @@ GameObject:
   - component: {fileID: 399919684}
   m_Layer: 0
   m_Name: TopeSuperior
-  m_TagString: Untagged
+  m_TagString: Borde
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -860,7 +860,7 @@ GameObject:
   - component: {fileID: 487962339}
   m_Layer: 0
   m_Name: Player2
-  m_TagString: Untagged
+  m_TagString: PaddlePlayer
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -952,7 +952,7 @@ Transform:
   m_GameObject: {fileID: 487962338}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 8.26, y: 2.3, z: 0}
+  m_LocalPosition: {x: 8.26, y: 0.25, z: 0}
   m_LocalScale: {x: 0.4215625, y: 2.784375, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1051,7 +1051,7 @@ GameObject:
   - component: {fileID: 655795934}
   m_Layer: 0
   m_Name: TopeInferior
-  m_TagString: Untagged
+  m_TagString: Borde
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1232,6 +1232,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BallBehaviour
   speed: 2
+  incrementSpeed: 0.3
+  maxBallSpeed: 60
 --- !u!65 &877798013
 BoxCollider:
   m_ObjectHideFlags: 0
