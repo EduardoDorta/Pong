@@ -13,6 +13,10 @@ public class BallBehaviour : MonoBehaviour
     [SerializeField]
     float maxBallSpeed = 60f;
 
+    public AudioClip audioClip;
+    public AudioSource audioSource;
+
+
     Vector3 direction = Vector3.right;
 
     void Start()
@@ -63,8 +67,10 @@ public class BallBehaviour : MonoBehaviour
         {
             direction.y = direction.y * -1;
         }
+        audioSource.PlayOneShot(audioClip);
 
-}
+
+    }
 
     private void OnTriggerEnter(Collider other)
     {
