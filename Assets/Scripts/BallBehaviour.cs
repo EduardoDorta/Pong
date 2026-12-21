@@ -1,7 +1,11 @@
+using System.Runtime.CompilerServices;
 using UnityEngine;
 
 public class BallBehaviour : MonoBehaviour
 {
+    [SerializeField]
+    ScoreManager scoreManager;
+    float originalSpeed;
     [SerializeField]
     float speed = 2.0f;
     [SerializeField]
@@ -13,10 +17,15 @@ public class BallBehaviour : MonoBehaviour
 
     void Start()
     {
+        originalSpeed = speed;
+
         LanzarPelota();
     }
     void LanzarPelota()
     {
+        speed = originalSpeed;
+        transform.position = Vector3.up;
+        direction = Vector3.zero;
         if (Random.Range(0.0f, 1.0f) > 0.5f)
         {
             direction = Vector3.left;
@@ -55,6 +64,21 @@ public class BallBehaviour : MonoBehaviour
             direction.y = direction.y * -1;
         }
 
+}
 
+    private void OnTriggerEnter(Collider other)
+    {
+        if (other.CompareTag("Porteria1"))
+        {
+            LanzarPelota();
+            Debug.Log("Pelota entra en porteria1" + other.gameObject.name);
+            scoreManager.PlayerTwoScore();
+        }
+        else if (other.CompareTag("Porteria2"))
+        {
+            LanzarPelota();
+            Debug.Log("Pelota entra en porteria1" + other.gameObject.name);
+            scoreManager.PlayerOneScore();
+        }
     }
 }

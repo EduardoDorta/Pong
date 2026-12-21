@@ -6,6 +6,8 @@ TagManager:
   tags:
   - PaddlePlayer
   - Borde
+  - Porteria1
+  - Porteria2
   layers:
   - Default
   - TransparentFX
